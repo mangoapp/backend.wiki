@@ -13,3 +13,6 @@ Note that all API calls outside of the authentication section must have the Auth
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
 | /v1/courses| Post        |   name,sectionName| Creates new course and section with the names given|"success", or error message|
+| /v1/users/sections|Get|   | |Array of sections/courses the user is enrolled in|
+| /v1/users/sections|Post        |   email,sectionid| Invites user to course. Logged in user must have permission.|"success", or error message|
+| /v1/users/sections/accept|Post        |   token| Accepts a section invite, adds user to section|"success", or error message|
