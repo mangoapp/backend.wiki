@@ -23,6 +23,6 @@ Announcements are made to a particular section, not a course. Any user enrolled 
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
 | /v1/announcements| Post        |   title,body, sectionID| Creates new announcement with the provided paramaters|"success", or error message|
-| /v1/announcements| Get         | sectionID  | | Array of announcements for the specified section, or error message|
+| /v1/announcements/{section_id}| Get         | section_id  | | Array of announcements for the specified section, or error message|
 | /v1/announcements/edit| Post         | sectionID,announcement_id  | Edits the corresponding announcement | "success" or error message|
 | /v1/announcements/delete| Post         | sectionID,announcement_id  | Deletes the corresponding announcement | "success" or error message|
