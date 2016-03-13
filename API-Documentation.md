@@ -28,3 +28,12 @@ Announcements are made to a particular section, not a course. Any user enrolled 
 | /v1/announcements/{section_id}| Get         | | | Array of announcements for the specified section, or error message|
 | /v1/announcements/edit| Post         | sectionID,announcement_id  | Edits the corresponding announcement | "success" or error message|
 | /v1/announcements/delete| Post         | sectionID,announcement_id  | Deletes the corresponding announcement | "success" or error message|
+
+
+###Assignments
+Announcements are specific to each section. Each assignment can optionally have a deadline. 
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/sections/{section_id}/assignments| Get |   |  | Array of announcements for the specified section
+| /v1/sections/{section_id}/assignments| Post | title,description,filesubmission,category_id, deadline(optional)  | Creates specified assignment | "success", or error message
