@@ -31,9 +31,9 @@ Announcements are made to a particular section, not a course. Any user enrolled 
 
 
 ###Assignments
-Announcements are specific to each section. Each assignment can optionally have a deadline. 
+Announcements are specific to each section. Each assignment can optionally have a deadline. Deadlines should be provided in the format "Y-m-d H:i", for example "2016-01-11 7:58".
 
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
 | /v1/sections/{section_id}/assignments| Get |   |  | Array of announcements for the specified section
-| /v1/sections/{section_id}/assignments| Post | title,description,filesubmission,category_id, deadline(optional)  | Creates specified assignment | "success", or error message
+| /v1/sections/{section_id}/assignments| Post | title,description,filesubmission(boolean),category_id, deadline(optional)  | Creates specified assignment | "success", or error message
