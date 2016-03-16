@@ -44,7 +44,7 @@ If the quiz attribute is set to true, then the quiz data should be provided as j
 
 
 ###Grades
-
+Each assignment can have a grade entry for each student in the assignment's section. Each grade must be assigned a category. A default category worth 100% of the class is created for each section automatically; However, if a new category is created for that section the default category will become worth 0%. 
 
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
