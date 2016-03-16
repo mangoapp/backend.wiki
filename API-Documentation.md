@@ -31,9 +31,13 @@ Announcements are made to a particular section, not a course. Any user enrolled 
 
 
 ###Assignments
-Announcements are specific to each section. Each assignment can optionally have a deadline. Deadlines should be provided in the format "Y-m-d H:i", for example "2016-01-11 7:58".
+Announcements are specific to each section. Each assignment can optionally have a deadline. Deadlines should be provided in the format "Y-m-d H:i", for example "2016-01-11 7:58". Body attributes with a * are optional. 
+
+If the quiz attribute is set to true, then the quiz data should be provided as json. 
 
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
 | /v1/sections/{section_id}/assignments| Get |   |  | Array of announcements for the specified section
-| /v1/sections/{section_id}/assignments| Post | title,description,filesubmission(boolean),category_id, deadline(optional)  | Creates specified assignment | "success", or error message
+| /v1/sections/{section_id}/assignments| Post | title,description,filesubmission(boolean),quiz(boolean),*data(json),category_id, *deadline  | Creates specified assignment | "success", or error message
+| /v1/sections/{section_id}/updateAssignment| Post | title,description,filesubmission(boolean),quiz(boolean),*data(json),category_id, *deadline  | Updates specified assignment | "success", or error message
+| /v1/sections/{section_id}/deleteAssignment| Post | id | Deletes specified quiz | "success", or error message
