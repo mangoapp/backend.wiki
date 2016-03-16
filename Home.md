@@ -1,1 +1,1 @@
-Welcome to the backend wiki!
+Welcome to the backend wiki! You can review the API documentation [here](https://github.com/mangoapp/backend/wiki/API-Documentation).
