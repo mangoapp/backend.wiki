@@ -41,3 +41,15 @@ If the quiz attribute is set to true, then the quiz data should be provided as j
 | /v1/sections/{section_id}/assignments| Post | title,description,filesubmission(boolean),quiz(boolean),*data(json),category_id, *deadline  | Creates specified assignment | "success", or error message
 | /v1/sections/{section_id}/updateAssignment| Post | title,description,filesubmission(boolean),quiz(boolean),*data(json),category_id, *deadline  | Updates specified assignment | "success", or error message
 | /v1/sections/{section_id}/deleteAssignment| Post | id | Deletes specified quiz | "success", or error message
+
+
+###Grades
+
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/sections/{section_id}/grades| Get |   |  | Returns grades for the current user in the specified section
+| /v1/assignments/{assignment_id}/grades| Get |   |  | Returns all grades for all user for specified assignment
+| /v1/assignments/{assignment_id}/grades| Post|  score, user_id |  Creates a grade for the assignment/user given| "success" or error message
+| /v1/assignments/{assignment_id}/updateGrade| Post|  score, grade_id |  Updates the grade for the given grade entry| "success" or error message
+| /v1/assignments/{assignment_id}/deleteGrade| Post|  grade_id |  Deletes the grade for the given grade entry| "success" or error message
