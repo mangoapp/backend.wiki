@@ -53,3 +53,15 @@ Each assignment can have a grade entry for each student in the assignment's sect
 | /v1/assignments/{assignment_id}/grades| Post|  score, user_id |  Creates a grade for the assignment/user given| "success" or error message
 | /v1/assignments/{assignment_id}/updateGrade| Post|  score, grade_id |  Updates the grade for the given grade entry| "success" or error message
 | /v1/assignments/{assignment_id}/deleteGrade| Post|  grade_id |  Deletes the grade for the given grade entry| "success" or error message
+
+
+###Grade Categories
+Each section can have multiple grade categories. These are useful for weighting or organizing assignments. All sections have a default category which can not be deleted or updated. Changing which assignments are in which categories is done through the Assignment endpoints, not the category endpoints.  
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/sections/{section_id}/categories| Get |   |  | Returns categories for the given section
+| /v1/sections/{section_id}/categories/{category_id}/assignments| Get |   |  | Returns assignments inside this category
+| v1/sections/{section_id}/categories| Post| name,weight  |  Creates given category | "success" or error message
+| v1/sections/{section_id}/updateCategory| Post| id, name,weight  |  Updates given category | "success" or error message
+| v1/sections/{section_id}/deleteCategory| Post| id  |  Deletes given category | "success" or error message
