@@ -65,3 +65,20 @@ Each section can have multiple grade categories. These are useful for weighting 
 | v1/sections/{section_id}/categories| Post| name,weight  |  Creates given category | "success" or error message
 | v1/sections/{section_id}/updateCategory| Post| id, name,weight  |  Updates given category | "success" or error message
 | v1/sections/{section_id}/deleteCategory| Post| id  |  Deletes given category | "success" or error message
+
+
+###Forum
+Each course has its own forum space, but we still need to send the section ID that the user is in for authentication purposes.
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/forum/{section_id}/threads| Get |   |  | Returns all threads in a course forum space
+| /v1/forum/{section_id}/threads/{thread_id}/posts| Get |   |  | Returns all posts in a thread
+| v1/forum/threads| Post| section_id,title,body,anonymous,sticky  | Creates a thread | "success" or error message
+| v1/forum/threads/update| Post| section_id,thread_id,title,body,anonymous,sticky  |  Updates a thread given a thread_id | "success" or error message
+| v1/forum/threads/delete| Post| section_id,thread_id  |  Deletes given thread | "success" or error message
+| v1/forum/threads/lock| Post| section_id,thread_id  |  Locks given thread | "success" or error message
+| v1/forum/threads/unlock| Post| section_id,thread_id  |  Unlocks given thread | "success" or error message
+| v1/forum/posts| Post| section_id,thread_id,body,anonymous,reply_id  |  Posts a comment to a thread_id | "success" or error message
+| v1/forum/posts/update| Post| section_id,post_id,body,anonymous  |  Updates given post | "success" or error message
+| v1/forum/posts/delete| Post| section_id,post_id  |  Deletes given post | "success" or error message
