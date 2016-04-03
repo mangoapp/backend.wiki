@@ -14,7 +14,7 @@ Note that all API calls outside of the authentication section must have the Auth
 |----------|--------------|--------|--------|-------|
 | /v1/courses| Post        |   name,section_name| Creates new course and section with the names given|"success", or error message|
 | /v1/courses/sections| Post        |   course_id,section_name| Creates new section for the specified course.| "success" or error|
-| /v1/courses/sections| Delete      |   section_id| Deletes the specified section.| "success" or error|
+| /v1/sections| Delete      |   section_id| Deletes the specified section.| "success" or error|
 | /v1/users/sections|Get|   | |Array of sections the user is enrolled in with associated courses/roles|
 | /v1/users/sections|Post        |   email,sectionid| Invites user to course. Logged in user must have permission.|"success", or error message|
 | /v1/users/sections/accept|Post        |   token| Accepts a section invite, adds user to section|"success", or error message|
