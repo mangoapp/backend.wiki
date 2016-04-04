@@ -82,3 +82,12 @@ Each course has its own forum space, but we still need to send the section ID th
 | v1/forum/posts| Post| section_id,thread_id,body,anonymous,reply_id  |  Posts a comment to a thread_id | "success" or error message
 | v1/forum/posts/update| Post| section_id,post_id,body,anonymous  |  Updates given post | "success" or error message
 | v1/forum/posts/delete| Post| section_id,post_id  |  Deletes given post | "success" or error message
+
+
+###Notifications
+Each course has its own forum space, but we still need to send the section ID that the user is in for authentication purposes.
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/notifications| Get |   |  | Returns all unread notifications for hte logged in user
+| /v1/notifications| Post| id  | Marks the specified notification as read | "success" or error message
