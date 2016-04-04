@@ -12,7 +12,7 @@ Note that all API calls outside of the authentication section must have the Auth
 ###Course Management
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
-| /v1/courses| Post        |   name,section_name| Creates new course and section with the names given|"success", or error message|
+| /v1/courses| Post        |   name,section_name,type| Creates new course and section with the type and names given. Type must exist in the types table |"success", or error message|
 | /v1/courses/sections| Post        |   course_id,section_name| Creates new section for the specified course.| "success" or error|
 | /v1/sections| Delete      |   section_id| Deletes the specified section.| "success" or error|
 | /v1/users/sections|Get|   | |Array of sections the user is enrolled in with associated courses/roles|
