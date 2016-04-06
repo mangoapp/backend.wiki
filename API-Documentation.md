@@ -83,6 +83,8 @@ Each course has its own forum space, but we still need to send the section ID th
 | v1/forum/posts| Post| section_id,thread_id,body,anonymous,reply_id  |  Posts a comment to a thread_id | "success" or error message
 | v1/forum/posts/update| Post| section_id,post_id,body,anonymous  |  Updates given post | "success" or error message
 | v1/forum/posts/delete| Post| section_id,post_id  |  Deletes given post | "success" or error message
+| v1/forum/like| Post| section_id,post_id  |  Likes given post | "success" or error message
+| v1/forum/unlike| Post| section_id,post_id  |  Unlikes given post | "success" or error message
 
 
 ###Notifications
