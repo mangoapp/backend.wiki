@@ -18,6 +18,7 @@ Note that all API calls outside of the authentication section must have the Auth
 | /v1/users/sections|Get|   | |Array of sections the user is enrolled in with associated courses/roles|
 | /v1/users/sections|Post        |   email,sectionid| Invites user to course. Logged in user must have permission.|"success", or error message|
 | /v1/users/sections/accept|Post        |   token| Accepts a section invite, adds user to section|"success", or error message|
+| /v1/sections/{section_id}/students |Get|   | | List of students in given section|
 
 ###Announcements
 Announcements are made to a particular section, not a course. Any user enrolled within the section can view the announcements, but only a TA or instructor can create a new announcement. 
