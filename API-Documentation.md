@@ -93,7 +93,7 @@ Each course has its own forum space, but we still need to send the section ID th
 | v1/forum/posts/delete| Post| section_id,post_id  |  Deletes given post | "success" or error message
 | v1/forum/like| Post| section_id,post_id  |  Likes given post | "success" or error message
 | v1/forum/unlike| Post| section_id,post_id  |  Unlikes given post | "success" or error message
-
+| v1/forum/numLike| Post| section_id,post_id  |  Total score for given post | score or error message
 
 ###Notifications
 Each course has its own forum space, but we still need to send the section ID that the user is in for authentication purposes.
