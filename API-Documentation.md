@@ -80,6 +80,8 @@ Each course has its own forum space, but we still need to send the section ID th
 | v1/forum/threads/delete| Post| section_id,thread_id  |  Deletes given thread | "success" or error message
 | v1/forum/threads/lock| Post| section_id,thread_id  |  Locks given thread | "success" or error message
 | v1/forum/threads/unlock| Post| section_id,thread_id  |  Unlocks given thread | "success" or error message
+| v1/forum/threads/sticky| Post| section_id,thread_id  |  Sticky given thread | "success" or error message
+| v1/forum/threads/unsticky| Post| section_id,thread_id  |  Unsticky given thread | "success" or error message
 | v1/forum/posts| Post| section_id,thread_id,body,anonymous,reply_id  |  Posts a comment to a thread_id | "success" or error message
 | v1/forum/posts/update| Post| section_id,post_id,body,anonymous  |  Updates given post | "success" or error message
 | v1/forum/posts/delete| Post| section_id,post_id  |  Deletes given post | "success" or error message
