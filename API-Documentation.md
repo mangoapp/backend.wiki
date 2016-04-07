@@ -47,6 +47,8 @@ If the quiz attribute is set to true, then the quiz data should be provided as j
 ###Grades
 Each assignment can have a grade entry for each student in the assignment's section. Each grade must be assigned a category. A default category worth 100% of the class is created for each section automatically; However, if a new category is created for that section the default category will become worth 0%. 
 
+The quiz data should be in the format [0,1,2], where the numbers represent the id of the multiple choice selection. 
+
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
 | /v1/sections/{section_id}/grades| Get |   |  | Returns grades for the current user in the specified section
@@ -57,6 +59,7 @@ Each assignment can have a grade entry for each student in the assignment's sect
 | /v1/sections/{section_id}/myAverage| GET |   |  | Gets the current users average grade
 | /v1/sections/{section_id}/users/{userId}/currentAverage| GET |   |  | Gets the specified users average grade. Requires instructor permissions. 
 | /v1/sections/{section_id}/allAverages| GET |   |  | Gets average grade for all users in section. Requires instructor permissions. 
+| /v1/sections/{section_id}/submitQuiz| POST | assignment_id, answers  | Submits the given quiz | "success" or error message 
 
 
 ###Grade Categories
