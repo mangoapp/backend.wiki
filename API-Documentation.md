@@ -54,6 +54,8 @@ Each assignment can have a grade entry for each student in the assignment's sect
 | /v1/assignments/{assignment_id}/grades| Post|  score, user_id |  Creates a grade for the assignment/user given| "success" or error message
 | /v1/assignments/{assignment_id}/updateGrade| Post|  score, grade_id |  Updates the grade for the given grade entry| "success" or error message
 | /v1/assignments/{assignment_id}/deleteGrade| Post|  grade_id |  Deletes the grade for the given grade entry| "success" or error message
+| /v1/sections/{section_id}/myAverage| GET |   |  | Gets the current users average grade
+| /v1/sections/{section_id}/users/{userId}/currentAverage| GET |   |  | Gets the specified users average grade. Requires instructor permissions. 
 
 
 ###Grade Categories
