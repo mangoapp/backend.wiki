@@ -42,6 +42,7 @@ If the quiz attribute is set to true, then the quiz data should be provided as j
 | /v1/sections/{section_id}/assignments| Post | title,description,filesubmission(boolean),quiz(boolean),*data(json),category_id, *deadline  | Creates specified assignment | "success", or error message
 | /v1/sections/{section_id}/updateAssignment| Post | title,description,filesubmission(boolean),quiz(boolean),*data(json),category_id, *deadline  | Updates specified assignment | "success", or error message
 | /v1/sections/{section_id}/deleteAssignment| Post | id | Deletes specified quiz | "success", or error message
+| /v1/sections/assignments/{assignment_id}| GET |   |  | Gets the quiz data for the given assignment
 
 
 ###Grades
