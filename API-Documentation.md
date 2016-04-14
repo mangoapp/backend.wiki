@@ -105,7 +105,7 @@ Each course has its own forum space, but we still need to send the section ID th
 | /v1/notifications| Post| id  | Marks the specified notification as read | "success" or error message
 
 
-###File Uploads
+###Assignment File Submissions
 If an assignment has file submission enabled, students may upload files to be graded by their instructor. Files must be in pdf format to be accept by the server. If the deadline for the assignment as passed, no files may be submitted. If students submit a file for the same assignment twice, the new file will replace the old one. 
 
 In order to view a file, the logged in user must be the owner of the file or the instructor for that class. 
@@ -116,3 +116,13 @@ In order to view a file, the logged in user must be the owner of the file or the
 | /v1/assignments/{assignment_id}/upload| Post | file  | Uploads the given file to the server | "success" or error message
 | /v1/assignments/{assignment_id}/uploads| Get |   |  | Returns all submitted files for an assignment
 | /v1/files/{file_id}| Get |   |  | Returns the file with the given id. 
+
+
+###Course Content
+Instructors may choose to upload documents to sections they control. This will allow any students in the section to view and download those documents. Course Content uploads work similarly to assignment file uploads. As before, only PDF documents are allowed. 
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/sections/{section_id}/upload| Post | file  | Uploads the given file to the server | "success" or error message
+| /v1/sections/{section_id}/uploads| Get |   |  | Returns all course content files
+| /v1/sections/files/{file_id}| Get |   |  | Returns the file with the given id. 
