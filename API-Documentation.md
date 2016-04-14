@@ -126,3 +126,4 @@ Instructors may choose to upload documents to sections they control. This will a
 | /v1/sections/{section_id}/upload| Post | file  | Uploads the given file to the server | "success" or error message
 | /v1/sections/{section_id}/uploads| Get |   |  | Returns all course content files
 | /v1/sections/files/{file_id}| Get |   |  | Returns the file with the given id. 
+| /v1/sections/files/{file_id}/delete| Post|   | Deletes the given file. Requires TA permissions. | "success" or error message. 
