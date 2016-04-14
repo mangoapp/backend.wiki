@@ -103,3 +103,16 @@ Each course has its own forum space, but we still need to send the section ID th
 |----------|--------------|--------|--------|-------|
 | /v1/notifications| Get |   |  | Returns all unread notifications for hte logged in user
 | /v1/notifications| Post| id  | Marks the specified notification as read | "success" or error message
+
+
+###File Uploads
+If an assignment has file submission enabled, students may upload files to be graded by their instructor. Files must be in pdf format to be accept by the server. If the deadline for the assignment as passed, no files may be submitted. If students submit a file for the same assignment twice, the new file will replace the old one. 
+
+In order to view a file, the logged in user must be the owner of the file or the instructor for that class. 
+
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/assignments/{assignment_id}/upload| Post | file  | Uploads the given file to the server | "success" or error message
+| /v1/assignments/{assignment_id}/uploads| Get |   |  | Returns all submitted files for an assignment
+| /v1/files/{file_id}| Get |   |  | Returns the file with the given id. 
