@@ -127,3 +127,19 @@ Instructors may choose to upload documents to sections they control. This will a
 | /v1/sections/{section_id}/uploads| Get |   |  | Returns all course content files
 | /v1/sections/files/{file_id}| Get |   |  | Returns the file with the given id. 
 | /v1/sections/files/{file_id}/delete| Post|   | Deletes the given file. Requires TA permissions. | "success" or error message. 
+
+
+
+###Polls
+Instructors may choose to create in-class polls for their students to take. This is useful for taking attendance or giving in-class quizzes. Polls are created as closed by default. Responses may only be submitted while the poll is open. 
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/sections/polls| Post| answer,section_id,description  | Creates a new poll | "success" or error message. 
+| /v1/sections/polls/update| Post| poll_id,answer,section_id,description  | Updates the given poll | "success" or error message. 
+| /v1/sections/polls/delete| Post| poll_id  | Creates the given poll | "success" or error message. 
+| /v1/sections/{section_id}/polls| Get| |  | Returns all polls in the section, even closed polls
+| /v1/sections/{section_id}/activePolls| Get| |  |  Returns all currently active polls in the section
+| /v1/sections/polls/{poll_id}/openPoll| Post|  | Opens the given poll for responses | "success" or error message. 
+| /v1/sections/polls/{poll_id}/closePoll| Post|  | Closes the given poll for responses | "success" or error message. 
+| /v1/sections/polls/{poll_id}/submitResponse| Post| answer | Submits the response given | "success" or error message. 
