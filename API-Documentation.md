@@ -143,3 +143,12 @@ Instructors may choose to create in-class polls for their students to take. This
 | /v1/sections/polls/{poll_id}/openPoll| Post|  | Opens the given poll for responses | "success" or error message. 
 | /v1/sections/polls/{poll_id}/closePoll| Post|  | Closes the given poll for responses | "success" or error message. 
 | /v1/sections/polls/{poll_id}/submitResponse| Post| answer | Submits the response given | "success" or error message. 
+
+
+
+###Search
+Students or instructors can make use of the unified search feature to quickly look up assignments, threads, and announcements. 
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/sections/{section_id}/search/{search_query}| Get| | | Search result data 
