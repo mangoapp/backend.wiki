@@ -152,3 +152,15 @@ Students or instructors can make use of the unified search feature to quickly lo
 | URI      |      Action  |  Body  | Result  | Response |
 |----------|--------------|--------|--------|-------|
 | /v1/sections/{section_id}/search/{search_query}| Get| | | Search result data 
+
+###Events
+Instructors may create events that show up on the course calendar, and will also show up on student's calendars.
+
+| URI      |      Action  |  Body  | Result  | Response |
+|----------|--------------|--------|--------|-------|
+| /v1/sections/{section_id}/events | Get| | Gets all events in a section | "success" or error message. 
+| /v1/users/events | Get | | Gets all events a user is subscribed to | "success" or error message. 
+| /v1/sections/events/create| Post| title, description, begin (unix timestamp), end (unix timestamp), section_id| Creates the given event | "success" or error message. 
+| /v1/sections/events/update| Post| title, description, begin (unix timestamp), end (unix timestamp), section_id, event_id| Updates the given event | "success" or error message. 
+| /v1/sections/events/delete| Post| title, description, begin (unix timestamp), end (unix timestamp), section_id, event_id| Updates the given event | "success" or error message. 
+| /v1/calendar/{uuid}| Get| | Get iCal given a user UUID (in JWT) | "success" or error message. 
