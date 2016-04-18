@@ -143,7 +143,7 @@ Instructors may choose to create in-class polls for their students to take. This
 | /v1/sections/polls/{poll_id}/openPoll| Post|  | Opens the given poll for responses | "success" or error message. 
 | /v1/sections/polls/{poll_id}/closePoll| Post|  | Closes the given poll for responses | "success" or error message. 
 | /v1/sections/polls/{poll_id}/submitResponse| Post| answer | Submits the response given | "success" or error message. 
-
+| /v1/sections/polls/1/responses| Get|  |   |  Gets a list of responses their users for the poll
 
 
 ###Search
