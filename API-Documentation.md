@@ -115,6 +115,7 @@ In order to view a file, the logged in user must be the owner of the file or the
 |----------|--------------|--------|--------|-------|
 | /v1/assignments/{assignment_id}/upload| Post | file  | Uploads the given file to the server | "success" or error message
 | /v1/assignments/{assignment_id}/uploads| Get |   |  | Returns all submitted files for an assignment
+| /v1/assignments/{assignment_id}/checkUpload| Get |   |  | Returns the submitted file, or "no_file_submitted"
 | /v1/files/{file_id}| Get |   |  | Returns the file with the given id. 
 
 
