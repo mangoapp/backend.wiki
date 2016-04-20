@@ -167,3 +167,4 @@ Instructors may create events that show up on the course calendar, and will also
 | /v1/sections/events/update| Post| title, description, begin (unix timestamp), end (unix timestamp), section_id, event_id| Updates the given event | "success" or error message. 
 | /v1/sections/events/delete| Post| title, description, begin (unix timestamp), end (unix timestamp), section_id, event_id| Updates the given event | "success" or error message. 
 | /v1/calendar/{uuid}| Get| | Get iCal given a user UUID (in JWT) | "success" or error message. 
+| /v1/calendar/section/{id}| Get| | Get iCal given a section id | "success" or error message. 
