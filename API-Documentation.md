@@ -57,7 +57,7 @@ The quiz data should be in the format [0,1,2], where the numbers represent the i
 | /v1/sections/{section_id}/grades| Get |   |  | Returns grades for the current user in the specified section
 | /v1/assignments/{assignment_id}/grades| Get |   |  | Returns all grades for all user for specified assignment
 | /v1/assignments/{assignment_id}/grades| Post|  score, user_id |  Creates a grade for the assignment/user given| "success" or error message
-| /v1/assignments/{assignment_id}/updateGrade| Post|  score, grade_id |  Updates the grade for the given grade entry| "success" or error message
+| /v1/assignments/{assignment_id}/updateGrade| Post|  score, user_id |  Updates the grade for the given grade entry or creates it if it doesnt exist| "success" or error message
 | /v1/assignments/{assignment_id}/deleteGrade| Post|  grade_id |  Deletes the grade for the given grade entry| "success" or error message
 | /v1/sections/{section_id}/myAverage| GET |   |  | Gets the current users average grade
 | /v1/sections/{section_id}/users/{userId}/currentAverage| GET |   |  | Gets the specified users average grade. Requires instructor permissions. 
